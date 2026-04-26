@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王桉琦 - 个人介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background-image: url('https://cdn.phototourl.com/free/2026-04-26-faa4b8c8-9a2b-4f3c-ace3-fe52c006f665.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* 半透明卡片核心修改 */
+        .card {
+            background: rgba(255, 255, 255, 0.45);
+            width: 100%;
+            max-width: 500px;
+            padding: 40px 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 8px;
+        }
+
+        .mbti {
+            display: inline-block;
+            background: #f0f8ff;
+            color: #2d7dbb;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .info {
+            text-align: left;
+            margin: 15px 0;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        .info strong {
+            color: #111;
+            display: inline-block;
+            width: 90px;
+        }
+
+        .title {
+            margin: 25px 0 10px;
+            font-size: 18px;
+            color: #2d7dbb;
+            font-weight: bold;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img class="avatar" src="https://cdn.phototourl.com/free/2026-04-26-c7b5e6c6-5605-40aa-a1b0-f29c2206a484.jpg" alt="头像">
+        
+        <div class="name">王桉琦</div>
+        <div class="mbti">ENFJ</div>
+
+        <div class="info">
+            <strong>学校：</strong>Zhengzhou University of Aeronautics<br>
+            <strong>专业：</strong>Aircraft Design and Engineering<br>
+            <strong>性格：</strong>热情善良、有责任心
+        </div>
+
+        <div class="title">爱好</div>
+        <div class="info">
+            运动、摄影、听音乐、旅游
+        </div>
+
+        <div class="title">联系方式</div>
+        <div class="info">
+            <strong>电话：</strong>153****3931<br>
+            <strong>邮箱：</strong>waq@zua.edu.cn<br>
+            <strong>微信：</strong>66666666
+        </div>
+    </div>
+
+</body>
+</html>
